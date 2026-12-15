@@ -1,7 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_medicaddons_industrial_surg_instruments.label>instrumentos quirúrgicos industriales</sd_medicaddons_industrial_surg_instruments.label>
-  <sd_medicaddons_industrial_surg_instruments.description>Estos instrumentos aún lucen aterradores, pero no afectarán las posibilidades de tratamiento.</sd_medicaddons_industrial_surg_instruments.description>
-  <sd_medicaddons_industrial_surg_lamp.label>lámpara quirúrgica industrial</sd_medicaddons_industrial_surg_lamp.label>
-  <sd_medicaddons_industrial_surg_lamp.description>Iluminar las cosas adquiere un significado totalmente nuevo si se está operando a una persona con cuerpo abierto.</sd_medicaddons_industrial_surg_lamp.description>
 </LanguageData>

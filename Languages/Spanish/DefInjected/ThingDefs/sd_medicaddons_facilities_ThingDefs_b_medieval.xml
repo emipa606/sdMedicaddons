@@ -1,9 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_medicaddons_medieval_surg_washpan.label>recipiente de lavado medieval</sd_medicaddons_medieval_surg_washpan.label>
-  <sd_medicaddons_medieval_surg_washpan.description>El dispositivo más sencillo para mantener las manos de tus médicos limpias.</sd_medicaddons_medieval_surg_washpan.description>
-  <sd_medicaddons_medieval_surg_instruments.label>instrumentos quirúrgicos medievales</sd_medicaddons_medieval_surg_instruments.label>
-  <sd_medicaddons_medieval_surg_instruments.description>El temor a una operación con estos instrumentos acelerará la recuperación de los colonos.</sd_medicaddons_medieval_surg_instruments.description>
-  <sd_medicaddons_medieval_surg_lamp.label>lámpara quirúrgica medieval</sd_medicaddons_medieval_surg_lamp.label>
-  <sd_medicaddons_medieval_surg_lamp.description>La lámpara se prendió y el médico se dio cuenta que estaba amputando la pierna sana.</sd_medicaddons_medieval_surg_lamp.description>
 </LanguageData>

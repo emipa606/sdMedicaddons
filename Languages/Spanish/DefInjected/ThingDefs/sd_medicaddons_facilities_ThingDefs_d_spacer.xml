@@ -1,9 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_medicaddons_spacer_surg_vitalsmonitor.label>monitor de signos vitales espacial</sd_medicaddons_spacer_surg_vitalsmonitor.label>
-  <sd_medicaddons_spacer_surg_vitalsmonitor.description>No se parece mucho al monitor de signos vitales normal, ya que este bebé viene con un conjunto de nuevas funciones para monitorear a los pacientes.</sd_medicaddons_spacer_surg_vitalsmonitor.description>
-  <sd_medicaddons_spacer_surg_instruments.label>instrumentos quirúrgicos espaciales</sd_medicaddons_spacer_surg_instruments.label>
-  <sd_medicaddons_spacer_surg_instruments.description>"Si uso el cortador de plasma aquí, debería de funcionar". No suena muy convincente, pero el paciente no sentirá dolor, o al menos eso es lo que dice el anuncio.</sd_medicaddons_spacer_surg_instruments.description>
-  <sd_medicaddons_spacer_surg_lamp.label>lámpara quirúrgica espacial</sd_medicaddons_spacer_surg_lamp.label>
-  <sd_medicaddons_spacer_surg_lamp.description>El último avance tecnológico en cirugía, literalmente una bola de luz flotante.</sd_medicaddons_spacer_surg_lamp.description>
 </LanguageData>
